@@ -1,0 +1,18 @@
+{
+  "name": "歴史クイズ1000 ｜ 難関中学受験",
+  "short_name": "歴史クイズ",
+  "description": "全11時代・1633問。4択と記述、年号・並べ替え・理由の問題に対応した中学受験の歴史クイズ。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#1a3c6e",
+  "lang": "ja",
+  "dir": "ltr",
+  "categories": ["education"],
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
